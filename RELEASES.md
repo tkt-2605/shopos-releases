@@ -34,3 +34,4 @@
 - v0.7.0, built from 26657b150943
 - v0.8.0, built from 25775e6e9fe9
 - v0.8.1, built from 1181d2d319db
+- v0.8.2, built from 3eec7aac9c0f
