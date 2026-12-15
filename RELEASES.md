@@ -40,3 +40,4 @@
 - v0.9.0, built from 85858859e1fd
 - v0.9.1, built from e0c10d84f13a
 - v0.9.2, built from 94dfe0e965c7
+- v0.9.5, built from f6b514d11e46
